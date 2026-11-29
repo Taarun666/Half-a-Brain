@@ -5,7 +5,7 @@ repos:
     - id: ruff-check
       args: [ --fix ]
       files: \.py$  
-    - id: ruff-format
+    - id: ruff-format 
       files: \.py$
 
 - repo: https://github.com/pre-commit/pre-commit-hooks
